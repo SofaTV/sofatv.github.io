@@ -1,0 +1,42 @@
+{
+ "versao": "2.6",
+ "novo": {
+  "pt": [
+   "Proteção contra listas e servidores maus: o código que tragam escondido não corre, e os endereços do teu router ou das tuas câmaras não se abrem",
+   "Uma lista com linhas estragadas mostra o resto, e nenhuma prende a app",
+   "Os guias de TV grandes carregam muito mais depressa",
+   "Condições de uso, que cada pessoa lê e aceita uma vez"
+  ],
+  "en": [
+   "Protection against bad lists and servers: any code hidden in them doesn't run, and addresses of your router or your cameras aren't opened",
+   "A list with broken lines still shows the rest, and none can lock up the app",
+   "Large TV guides load much faster",
+   "Terms of use, which each person reads and accepts once"
+  ],
+  "de": [
+   "Schutz vor bösartigen Listen und Servern: Versteckter Code darin läuft nicht, und Adressen deines Routers oder deiner Kameras werden nicht geöffnet",
+   "Eine Liste mit defekten Zeilen zeigt den Rest, und keine blockiert die App",
+   "Große TV-Programme laden viel schneller",
+   "Nutzungsbedingungen, die jeder einmal liest und akzeptiert"
+  ],
+  "es": [
+   "Protección contra listas y servidores malos: el código que traigan escondido no se ejecuta, y las direcciones de tu router o de tus cámaras no se abren",
+   "Una lista con líneas dañadas muestra el resto, y ninguna bloquea la app",
+   "Las guías de TV grandes cargan mucho más rápido",
+   "Condiciones de uso, que cada persona lee y acepta una vez"
+  ],
+  "fr": [
+   "Protection contre les listes et serveurs malveillants : le code qu'ils cachent ne s'exécute pas, et les adresses de ton routeur ou de tes caméras ne s'ouvrent pas",
+   "Une liste avec des lignes abîmées affiche le reste, et aucune ne bloque l'app",
+   "Les gros guides TV se chargent beaucoup plus vite",
+   "Conditions d'utilisation, que chacun lit et accepte une fois"
+  ]
+ },
+ "iphone": "sofatv.js",
+ "sinal": "a5cd6ee574ec587d7ea12ca7de245e75fbe5e9336f782b4a6e395d7f75ede42287d8391514d8e2a257af40349aa073476cd46619314a7a7fdc72d4f93076e8d9dbb77bc9a625cabbd1a009bb7000dd3f6ce2736e73b031021bf78c700812fd6be58aa86274ec5660a7050c37ba851dd31a5d17be3924a1288c1296060276f44f94b2cdc999c15f725d4b6a43271174da1d06c1bb90f82850f11f88be931c28dd1006eb62523b0c8d073e64442b7d92dcc5015355e1a38c24689d7a7c68f26278d2275b21b38aea2a6e0a3e82fcb94a6c3f8a3ef600350d328a1c6336b5908451e9adb35fa85ad1e96f9ec2d550b9e060ce8781b8c08835ca25deb93123a4aa37",
+ "apk": "sofatv-32.bin",
+ "apk64": "sofatv-64.bin",
+ "casas": [],
+ "fora": [],
+ "selo": "48e3709631202b87e20bda6dbb07a43446ce64e0218da9f18bc780dc22999a4d752b9a0535fd02ca0ea95c34deda9c118ba5384c929c00e61dd74651c5e304352f2366176fd21c6e66b3dab1780c3a715550d620312263aaee95f37df9920c9ebe64708d2947e8c3778c63fd4586e22565e738c26ea18fef73e39882226485f32db6a2c732eb4d9de9becefcc641fb11cb824d4a0a432b1d1f5b6e5dae8af245c60c33badc1545d83c604dfdb32983fbcbbdd33593fb380bd9da801a233fba851692fec4025d80becc8b2f6565160f8d220eb87211d9f1aaf857955ba92254c3a5c1e7a766717f9cc7ad21868e8da56cfe94ce4a5d5b9a536139f4bc3db16939"
+}
